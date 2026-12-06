@@ -64,8 +64,8 @@ class SavedTripsPage extends StatelessWidget {
                         tooltip: AppStrings.back,
                         icon: AppIcons.back,
                         onTap: () {
-                          FocusScope.of(context).unfocus();
-                          Navigator.maybePop(context);
+                          Navigator.pop(context);
+                          FocusManager.instance.primaryFocus?.unfocus();
                         },
                       ),
                       AppDimensions.gap12,
